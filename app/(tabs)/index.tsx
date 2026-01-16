@@ -198,6 +198,7 @@ export default function HomeScreen() {
                   { width: windowWidth },
                 ]}
                 resizeMode="cover"
+                imageStyle={tw`rounded-xl`}
               >
                 <View style={tw`bg-transparent`}>
                   <Text style={tw`text-white text-2xl font-bold`}>
@@ -279,6 +280,7 @@ export default function HomeScreen() {
                       source={product.image}
                       style={tw`size-[112px] mb-2`}
                       resizeMode="contain"
+                      accessibilityLabel={product.title}
                     />
                   </View>
 
@@ -327,6 +329,7 @@ export default function HomeScreen() {
                   source={require("@/assets/images/grill-icon.png")}
                   style={tw`size-[28px]`}
                   resizeMode="contain"
+                  accessibilityLabel="Outdoor category"
                 />
                 <Text style={tw`text-[#3E7F4A] font-medium`}>Outdoor</Text>
               </Pressable>
@@ -342,6 +345,7 @@ export default function HomeScreen() {
                   source={require("@/assets/images/appliance-icon.png")}
                   style={tw`size-[28px]`}
                   resizeMode="contain"
+                  accessibilityLabel="Appliances category"
                 />
                 <Text style={tw`text-[#1565C0] font-medium`}>Appliances</Text>
               </Pressable>

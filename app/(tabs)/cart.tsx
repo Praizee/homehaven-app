@@ -39,6 +39,7 @@ export default function CartScreen() {
                 source={product.image}
                 style={tw`size-[100px]`}
                 resizeMode="contain"
+                accessibilityLabel={product.title}
               />
 
               <View style={tw`gap-1 bg-transparent flex-1`}>

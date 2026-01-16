@@ -20,6 +20,7 @@ export default function AccountScreen() {
           source={require("@/assets/images/profile-bg.png")}
           style={tw`size-full`}
           resizeMode="cover"
+          imageStyle={tw`rounded-b-3xl`}
         >
           <View style={tw`bg-transparent relative size-full`}>
             <SafeAreaView
@@ -43,6 +44,7 @@ export default function AccountScreen() {
                   source={require("@/assets/images/user-profile.png")}
                   style={tw`size-[58px] rounded-full`}
                   resizeMode="contain"
+                  accessibilityLabel="User profile picture"
                 />
                 <View style={tw`flex-col gap-1 bg-transparent`}>
                   <Text style={tw`text-neutral-90 text-xl font-bold`}>
