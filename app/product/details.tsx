@@ -26,6 +26,7 @@ export default function ProductDetailsScreen() {
             source={require("@/assets/images/ekero-preview.png")}
             style={tw`size-[264px] mx-auto`}
             resizeMode="contain"
+            accessibilityLabel="Product main image"
           />
 
           {/* Thumbnail */}
@@ -35,6 +36,7 @@ export default function ProductDetailsScreen() {
                 source={require("@/assets/images/thumbnail-0.png")}
                 style={tw`size-[54px] border-[2px] border-primary rounded-xl`}
                 resizeMode="cover"
+                accessibilityLabel="Product thumbnail 1"
               />
             </Pressable>
             <Pressable style={({ pressed }) => [pressed && tw`opacity-60`]}>
@@ -42,6 +44,7 @@ export default function ProductDetailsScreen() {
                 source={require("@/assets/images/thumbnail-2.png")}
                 style={tw`size-[54px] rounded-xl`}
                 resizeMode="cover"
+                accessibilityLabel="Product thumbnail 2"
               />
             </Pressable>
             <Pressable style={({ pressed }) => [pressed && tw`opacity-60`]}>
@@ -49,6 +52,7 @@ export default function ProductDetailsScreen() {
                 source={require("@/assets/images/thumbnail-3.png")}
                 style={tw`size-[54px] rounded-xl`}
                 resizeMode="cover"
+                accessibilityLabel="Product thumbnail 3"
               />
             </Pressable>
           </View>

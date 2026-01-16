@@ -22,6 +22,15 @@ const Login = () => {
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
 
+  // Validate email format
+  const isValidEmail = (email: string) => {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email);
+  };
+
+  // Check if form is valid
+  const isFormValid = isValidEmail(email) && password.length >= 6;
+
   return (
     <SafeAreaView style={tw`flex-1 px-4 py-2 bg-neutral-20`}>
       <ScrollView>
@@ -105,9 +114,11 @@ const Login = () => {
               <View style={tw`flex-row`}>
                 <Pressable
                   onPress={() => router.push("(tabs)")}
+                  disabled={!isFormValid}
                   style={({ pressed }) => [
                     tw`bg-primary w-full px-8 py-3 rounded-lg`,
-                    pressed && tw`opacity-70`,
+                    !isFormValid && tw`opacity-50`,
+                    pressed && isFormValid && tw`opacity-70`,
                   ]}
                 >
                   <Text style={tw`text-white text-base font-bold text-center`}>
@@ -134,6 +145,7 @@ const Login = () => {
                   source={require("@/assets/images/google-icon.png")}
                   style={tw`size-[16px] mr-2`}
                   resizeMode="contain"
+                  accessibilityLabel="Google logo"
                 />
                 {/* <FontAwesome
                 name="google"
